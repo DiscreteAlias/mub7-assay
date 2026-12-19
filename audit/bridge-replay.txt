@@ -1,0 +1,5 @@
+Replay of AssayBridge declarations relative to their checked imports
+replaying AssayBridge
+leanchecker exit 0
+replaying AssayBridge
+leanchecker-paranoid exit 0

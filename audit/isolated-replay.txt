@@ -1,0 +1,4 @@
+'MUB7.mub7_unique_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AssayIsolated
+replaying AssayIsolated
+Lean, default replay and paranoid replay passed

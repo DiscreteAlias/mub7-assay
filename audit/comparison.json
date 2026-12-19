@@ -1,0 +1,103 @@
+{
+  "declarations": {
+    "MUB7.mub7_unique": 80205,
+    "MUB7.mub7_unique_five": 80219,
+    "Assay.minimum": 5101
+  },
+  "axioms": {
+    "MUB7.mub7_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "MUB7.mub7_unique_five": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Assay.minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "reachable": {
+    "MUB7.mub7_unique": {
+      "MUB7.mub7_unique": true,
+      "MUB7.mub7_unique_five": false,
+      "MUB7.EdgeHyp": true,
+      "MUB7.EdgeHyp.hasPK4": true,
+      "MUB7.no_DPU": true,
+      "MUB7.no_DPU'": true,
+      "MUB7.Sec5A.dpu_core": true,
+      "MUB7.P_orientation": true,
+      "MUB7.no_PPD": true,
+      "MUB7.no_PPU": true,
+      "MUB7.no_UUU": true,
+      "MUB7.D_trans": true,
+      "MUB7.D_no_K4": true,
+      "Assay.Five.cover": false,
+      "Assay.sharpLower": false,
+      "Assay.hasFour": false,
+      "Assay.excludeFour": false,
+      "MUB7.Sec5A.dpu_rel1": true,
+      "MUB7.Sec5A.dpu_rel2": true,
+      "MUB7.Sec5A.dpu_rel3": true,
+      "MUB7.Sec5A.dpu_rel4": true
+    },
+    "MUB7.mub7_unique_five": {
+      "MUB7.mub7_unique": false,
+      "MUB7.mub7_unique_five": true,
+      "MUB7.EdgeHyp": false,
+      "MUB7.EdgeHyp.hasPK4": false,
+      "MUB7.no_DPU": false,
+      "MUB7.no_DPU'": false,
+      "MUB7.Sec5A.dpu_core": false,
+      "MUB7.P_orientation": true,
+      "MUB7.no_PPD": true,
+      "MUB7.no_PPU": true,
+      "MUB7.no_UUU": true,
+      "MUB7.D_trans": true,
+      "MUB7.D_no_K4": true,
+      "Assay.Five.cover": true,
+      "Assay.sharpLower": true,
+      "Assay.hasFour": true,
+      "Assay.excludeFour": true,
+      "MUB7.Sec5A.dpu_rel1": true,
+      "MUB7.Sec5A.dpu_rel2": true,
+      "MUB7.Sec5A.dpu_rel3": true,
+      "MUB7.Sec5A.dpu_rel4": true
+    },
+    "Assay.minimum": {
+      "MUB7.mub7_unique": false,
+      "MUB7.mub7_unique_five": false,
+      "MUB7.EdgeHyp": false,
+      "MUB7.EdgeHyp.hasPK4": false,
+      "MUB7.no_DPU": false,
+      "MUB7.no_DPU'": false,
+      "MUB7.Sec5A.dpu_core": false,
+      "MUB7.P_orientation": false,
+      "MUB7.no_PPD": false,
+      "MUB7.no_PPU": false,
+      "MUB7.no_UUU": false,
+      "MUB7.D_trans": false,
+      "MUB7.D_no_K4": false,
+      "Assay.Five.cover": true,
+      "Assay.sharpLower": true,
+      "Assay.hasFour": false,
+      "Assay.excludeFour": false,
+      "MUB7.Sec5A.dpu_rel1": false,
+      "MUB7.Sec5A.dpu_rel2": false,
+      "MUB7.Sec5A.dpu_rel3": false,
+      "MUB7.Sec5A.dpu_rel4": false
+    }
+  },
+  "removed_named_theorems": [
+    "MUB7.EdgeHyp.noDPU",
+    "MUB7.Sec5A.dpu_core",
+    "MUB7.Sec5A.dpu_petData",
+    "MUB7.no_DPU",
+    "MUB7.no_DPU'"
+  ],
+  "contamination_control": true
+}

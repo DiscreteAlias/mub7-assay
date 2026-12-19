@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.gz binary
+*.pdf binary
+*.png binary
+audit/** linguist-generated=true
+exports/** linguist-generated=true
+proof/MUB7Graph.lean linguist-vendored=true

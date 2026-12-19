@@ -1,0 +1,90 @@
+{
+  "export": "witness.ndjson",
+  "sha256": "98484900bc2a31e6a9ef500507f924692dbc8fc1e4cbf5f2811caf70ebebd0a4",
+  "runs": [
+    {
+      "command": [
+        "leanchecker",
+        "--silent",
+        "--from-export",
+        "witness.ndjson"
+      ],
+      "binary_sha256": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0",
+      "seconds": 9.31,
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "leanchecker-paranoid",
+        "--silent",
+        "--from-export",
+        "witness.ndjson"
+      ],
+      "binary_sha256": "806b137ac3377df48ddbe204d556fb140f7c5eb12a828422def7ea5b8b87a8e6",
+      "seconds": 15.99,
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "lean4lean",
+        "--import",
+        "witness.ndjson"
+      ],
+      "binary_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+      "seconds": 12.71,
+      "status": 0,
+      "stdout": "[anonymous]:thmDecl Assay.Tests.dropA._proof_1_4: lean4lean took 1012\n[anonymous]:thmDecl Assay.Tests.dropB._proof_1_4: lean4lean took 1084\n[anonymous]:thmDecl Assay.Tests.dropD._proof_1_4: lean4lean took 1347\n[anonymous]:thmDecl Assay.Tests.dropE._proof_1_4: lean4lean took 1242\n[anonymous]:thmDecl Assay.Tests.withDPU._proof_1_4: lean4lean took 1275\nchecked 425 declarations\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "nanoda_bin",
+        "nanoda.json"
+      ],
+      "binary_sha256": "5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe",
+      "seconds": 4.16,
+      "status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "con-leche",
+        "witness.ndjson"
+      ],
+      "binary_sha256": "4f427da707e247bb9fc63e67ec92fdde3dd73a172d3945af84bec56485324f06",
+      "seconds": 3.04,
+      "status": 0,
+      "stdout": "con-leche: accepted 428 declarations (--verified)\n",
+      "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 2.9s\ncon-leche: stats: check pool: 2.986s wall, 9 workers, 429 records, busy 19.741s (73.4%); tail 1.312s after the last start, 9 busy then, 4.710s worker-time in it (39.8%)\ncon-leche: stats: peak RSS 0.89 GiB\n"
+    },
+    {
+      "command": [
+        "con-ron",
+        "witness.ndjson"
+      ],
+      "binary_sha256": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+      "seconds": 1.66,
+      "status": 0,
+      "stdout": "con-ron: accepted 428 declarations (--verified)\n",
+      "stderr": ""
+    }
+  ],
+  "nanoda_config": {
+    "use_stdin": false,
+    "export_file_path": "witness.ndjson",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "num_threads": 3,
+    "nat_extension": true,
+    "string_extension": true
+  }
+}

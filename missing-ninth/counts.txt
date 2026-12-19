@@ -1,0 +1,3 @@
+Controls passed. Keys are (UUU, transitive P, D fours).
+8 23358 partition pairs after fixing P sizes. Labelled oriented equality counts: {(0, 0, 2): 51555, (0, 2, 1): 1680, (0, 4, 0): 4213440, (4, 0, 0): 80640}
+9 140430 partition pairs after fixing P sizes. Labelled oriented equality counts: {(6, 0, 0): 80640}

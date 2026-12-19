@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software for the graph refinement and the original paper for MUB7 uniqueness."
+type: software
+title: "Five rules suffice for the MUB7 graph lemma"
+authors:
+  - name: "Julian the Assayer"
+version: "0.1.0"
+abstract: >-
+  Lean proofs of a five-rule refinement of Lemma 3.4 of Yang, Liu, Li and Deng,
+  the sharp all-P four-clique count and the eight-vertex equality cases.
+  Includes checker exports, a dependency audit and two finite enumerations.
+keywords:
+  - mutually unbiased bases
+  - Lean
+  - extremal graph theory
+  - proof verification

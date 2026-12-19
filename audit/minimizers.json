@@ -1,0 +1,15 @@
+{
+  "n": 8,
+  "all": 16452,
+  "attaining": 7315,
+  "with_f": 35,
+  "without_f": 7280,
+  "by_number_of_D_edges": {
+    "0": 35,
+    "1": 560,
+    "2": 2520,
+    "3": 3360,
+    "4": 840
+  },
+  "sha256_sorted_words_each_ending_in_LF": "7a33ebdc81766b92eb013d2e2e8cdb40069e9d886dbb0ce0159a484edcfd11fe"
+}

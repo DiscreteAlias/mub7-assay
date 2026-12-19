@@ -1,0 +1,5 @@
+n=6   total=1127   with f=77   minimum P fours=0
+n=7   total=3417   with f=120   minimum P fours=1
+n=8   total=16452   with f=212   minimum P fours=2
+PASS. Two enumerations agree for 6, 7, 8. Formula matches for 7 and 8.
+PASS. Five single-rule deletions, five orientations, two sharp cases.

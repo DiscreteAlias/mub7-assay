@@ -1,0 +1,2 @@
+[".PPPUUUU", "P.PPUUUU", "PP.PDUUU", "PPP.UUUU", "UUDU.PPP", "UUUUP.PP", "UUUUPP.P", "UUUUPPP."]
+'Assay.Figure.illustrated' depends on axioms: [propext, Classical.choice, Quot.sound]

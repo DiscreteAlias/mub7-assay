@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1512" viewBox="0 0 1800 1512" role="img" aria-labelledby="title desc"><title id="title">The missing ninth</title><desc id="desc">An eight-cell board and all four triples that use distinct rows and columns. The missing cell completes the board.</desc><defs><radialGradient id="night"><stop stop-color="#1b1710"/><stop offset="1" stop-color="#0b0a09"/></radialGradient><linearGradient id="lit" x2=".55" y2="1"><stop stop-color="#ffebb2"/><stop offset="1" stop-color="#cf9c50"/></linearGradient></defs><rect x="0" y="0" width="1800" height="1512" fill="url(#night)" stroke="none" stroke-width="2"/>
+<rect x="21" y="21" width="1758" height="1470" fill="none" stroke="#866737" stroke-width="2"/>
+<rect x="30" y="30" width="1740" height="1452" fill="none" stroke="#54432b" stroke-width="1"/>
+<path d="M30 21 l9 9 -9 9 -9 -9Z" fill="#e7c589"/>
+<path d="M30 1473 l9 9 -9 9 -9 -9Z" fill="#e7c589"/>
+<path d="M1770 21 l9 9 -9 9 -9 -9Z" fill="#e7c589"/>
+<path d="M1770 1473 l9 9 -9 9 -9 -9Z" fill="#e7c589"/>
+<g transform="translate(121 97) scale(1.125)"><circle cx="0" cy="0" r="31" fill="none" stroke="#8f7b56" stroke-width="1.400" opacity="1"/><circle cx="0" cy="0" r="27.500" fill="none" stroke="#534733" stroke-width="1" opacity="1"/><line x1="-12.000" y1="-5.000" x2="-20.000" y2="-5.000" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-11.852" y1="-6.877" x2="-15.803" y2="-7.503" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-11.413" y1="-8.708" x2="-19.021" y2="-11.180" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-10.692" y1="-10.448" x2="-14.256" y2="-12.264" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-9.708" y1="-12.053" x2="-16.180" y2="-16.756" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-8.485" y1="-13.485" x2="-11.314" y2="-16.314" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-7.053" y1="-14.708" x2="-11.756" y2="-21.180" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-5.448" y1="-15.692" x2="-7.264" y2="-19.256" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-3.708" y1="-16.413" x2="-6.180" y2="-24.021" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-1.877" y1="-16.852" x2="-2.503" y2="-20.803" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="-0.000" y1="-17.000" x2="-0.000" y2="-25.000" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="1.877" y1="-16.852" x2="2.503" y2="-20.803" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="3.708" y1="-16.413" x2="6.180" y2="-24.021" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="5.448" y1="-15.692" x2="7.264" y2="-19.256" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="7.053" y1="-14.708" x2="11.756" y2="-21.180" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="8.485" y1="-13.485" x2="11.314" y2="-16.314" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="9.708" y1="-12.053" x2="16.180" y2="-16.756" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="10.692" y1="-10.448" x2="14.256" y2="-12.264" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="11.413" y1="-8.708" x2="19.021" y2="-11.180" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="11.852" y1="-6.877" x2="15.803" y2="-7.503" stroke="#8f7b56" stroke-width="1" opacity="1"/><line x1="12.000" y1="-5.000" x2="20.000" y2="-5.000" stroke="#8f7b56" stroke-width="1" opacity="1"/><circle cx="0" cy="-5" r="9" fill="none" stroke="#e8c581" stroke-width="2.600" opacity="1"/><circle cx="0" cy="-5" r="2" fill="#e8c581" stroke="none" stroke-width="1" opacity="1"/><line x1="0" y1="4" x2="0" y2="21" stroke="#e8c581" stroke-width="2.600" opacity="1"/><line x1="-11" y1="11" x2="11" y2="11" stroke="#e8c581" stroke-width="2.600" opacity="1"/><path d="M -12 17 Q 0 23 12 17 Q 0 28 -12 17" fill="#e8c581" stroke="none" stroke-width="1" opacity="1"/></g>
+<text x="201" y="112" font-family="Cormorant Garamond" fill="#e7c589" font-size="41" font-weight="700" text-anchor="start" letter-spacing="4">JULIAN THE ASSAYER</text>
+<text x="1712" y="110" font-family="DM Mono" fill="#e7c589" font-size="34" font-weight="400" text-anchor="end" letter-spacing="1">MUB7  /  GRAPH THEORY</text>
+<path d="M90 164 L1710 164" stroke="#866737" stroke-width="2"/>
+<path d="M900 158 l6 6 -6 6 -6 -6Z" fill="#e7c589"/>
+<path d="M90 1148 L1710 1148" stroke="#866737" stroke-width="2"/>
+<path d="M900 1142 l6 6 -6 6 -6 -6Z" fill="#e7c589"/>
+<path d="M90 1361 L1710 1361" stroke="#866737" stroke-width="2"/>
+<path d="M900 1355 l6 6 -6 6 -6 -6Z" fill="#e7c589"/>
+<text x="900" y="321" font-family="Cormorant Garamond" fill="#fff2d3" font-size="174" font-weight="700" text-anchor="middle" letter-spacing="0">The missing ninth</text>
+<text x="900" y="409" font-family="DM Sans" fill="#e7c589" font-size="61" font-weight="500" text-anchor="middle" letter-spacing="0">Eight vertices force at least four all-U triangles.</text>
+<text x="900" y="484" font-family="DM Sans" fill="#fff2d3" font-size="47" font-weight="400" text-anchor="middle" letter-spacing="0">Keep (b)–(e) and (g). Drop (a) and (f).</text>
+<text x="446" y="590" font-family="DM Mono" fill="#e7c589" font-size="35" font-weight="400" text-anchor="middle" letter-spacing="2">THE EQUALITY CASE</text>
+<path d="M265 697 L627 697" stroke="#cea765" stroke-width="4"/>
+<path d="M261 697 L261 1059" stroke="#ae8a55" stroke-width="2.3"/>
+<path d="M269 697 L269 1059" stroke="#ae8a55" stroke-width="2.3"/>
+<path d="M265 878 L627 878" stroke="#cea765" stroke-width="4"/>
+<path d="M442 697 L442 1059" stroke="#ae8a55" stroke-width="2.3"/>
+<path d="M450 697 L450 1059" stroke="#ae8a55" stroke-width="2.3"/>
+<path d="M265 1059 L627 1059" stroke="#cea765" stroke-width="4"/>
+<path d="M623 697 L623 1059" stroke="#ae8a55" stroke-width="2.3"/>
+<path d="M631 697 L631 1059" stroke="#ae8a55" stroke-width="2.3"/>
+<circle cx="265" cy="697" r="56" fill="#100f0d" stroke="#e7c589" stroke-width="2" />
+<circle cx="265" cy="697" r="48" fill="url(#lit)" stroke="none" stroke-width="2" />
+<text x="265" y="716" font-family="DM Sans" fill="#100f0d" font-size="56" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<circle cx="446" cy="697" r="56" fill="#100f0d" stroke="#e7c589" stroke-width="2" />
+<circle cx="446" cy="697" r="48" fill="url(#lit)" stroke="none" stroke-width="2" />
+<text x="446" y="716" font-family="DM Sans" fill="#100f0d" font-size="56" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<circle cx="627" cy="697" r="56" fill="#100f0d" stroke="#e7c589" stroke-width="2" />
+<circle cx="627" cy="697" r="48" fill="url(#lit)" stroke="none" stroke-width="2" />
+<text x="627" y="716" font-family="DM Sans" fill="#100f0d" font-size="56" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<circle cx="265" cy="878" r="56" fill="#100f0d" stroke="#e7c589" stroke-width="2" />
+<circle cx="265" cy="878" r="48" fill="url(#lit)" stroke="none" stroke-width="2" />
+<text x="265" y="897" font-family="DM Sans" fill="#100f0d" font-size="56" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<circle cx="446" cy="878" r="56" fill="#100f0d" stroke="#e7c589" stroke-width="2" />
+<circle cx="446" cy="878" r="48" fill="url(#lit)" stroke="none" stroke-width="2" />
+<text x="446" y="897" font-family="DM Sans" fill="#100f0d" font-size="56" font-weight="700" text-anchor="middle" letter-spacing="0">5</text>
+<circle cx="627" cy="878" r="56" fill="#100f0d" stroke="#e7c589" stroke-width="2" />
+<circle cx="627" cy="878" r="48" fill="url(#lit)" stroke="none" stroke-width="2" />
+<text x="627" y="897" font-family="DM Sans" fill="#100f0d" font-size="56" font-weight="700" text-anchor="middle" letter-spacing="0">6</text>
+<circle cx="265" cy="1059" r="56" fill="#100f0d" stroke="#e7c589" stroke-width="2" />
+<circle cx="265" cy="1059" r="48" fill="url(#lit)" stroke="none" stroke-width="2" />
+<text x="265" y="1078" font-family="DM Sans" fill="#100f0d" font-size="56" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<circle cx="446" cy="1059" r="56" fill="#100f0d" stroke="#e7c589" stroke-width="2" />
+<circle cx="446" cy="1059" r="48" fill="url(#lit)" stroke="none" stroke-width="2" />
+<text x="446" y="1078" font-family="DM Sans" fill="#100f0d" font-size="56" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<circle cx="627" cy="1059" r="54" fill="#100f0d" stroke="#e7c589" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="627" y="1081" font-family="Cormorant Garamond" fill="#e7c589" font-size="68" font-weight="700" text-anchor="middle" letter-spacing="0">?</text>
+<path d="M853 560 L853 1092" stroke="#806031" stroke-width="1.7"/>
+<text x="1286" y="590" font-family="DM Mono" fill="#e7c589" font-size="35" font-weight="400" text-anchor="middle" letter-spacing="2">ALL FOUR U TRIPLES</text>
+<path d="M1038 659 L1174 659" stroke="#715732" stroke-width="1.7"/>
+<path d="M1038 659 L1038 795" stroke="#715732" stroke-width="1.7"/>
+<path d="M1038 727 L1174 727" stroke="#715732" stroke-width="1.7"/>
+<path d="M1106 659 L1106 795" stroke="#715732" stroke-width="1.7"/>
+<path d="M1038 795 L1174 795" stroke="#715732" stroke-width="1.7"/>
+<path d="M1174 659 L1174 795" stroke="#715732" stroke-width="1.7"/>
+<circle cx="1038" cy="659" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1038" cy="659" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1106" cy="659" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1174" cy="659" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1038" cy="727" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1106" cy="727" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1174" cy="727" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1174" cy="727" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1038" cy="795" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1106" cy="795" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1106" cy="795" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1174" cy="795" r="12" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" stroke-dasharray="4 4"/>
+<text x="1106" y="863" font-family="DM Mono" fill="#fff2d3" font-size="42" font-weight="400" text-anchor="middle" letter-spacing="0">1 · 6 · 8</text>
+<path d="M1398 659 L1534 659" stroke="#715732" stroke-width="1.7"/>
+<path d="M1398 659 L1398 795" stroke="#715732" stroke-width="1.7"/>
+<path d="M1398 727 L1534 727" stroke="#715732" stroke-width="1.7"/>
+<path d="M1466 659 L1466 795" stroke="#715732" stroke-width="1.7"/>
+<path d="M1398 795 L1534 795" stroke="#715732" stroke-width="1.7"/>
+<path d="M1534 659 L1534 795" stroke="#715732" stroke-width="1.7"/>
+<circle cx="1398" cy="659" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1466" cy="659" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1466" cy="659" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1534" cy="659" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1398" cy="727" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1466" cy="727" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1534" cy="727" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1534" cy="727" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1398" cy="795" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1398" cy="795" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1466" cy="795" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1534" cy="795" r="12" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" stroke-dasharray="4 4"/>
+<text x="1466" y="863" font-family="DM Mono" fill="#fff2d3" font-size="42" font-weight="400" text-anchor="middle" letter-spacing="0">2 · 6 · 7</text>
+<path d="M1038 909 L1174 909" stroke="#715732" stroke-width="1.7"/>
+<path d="M1038 909 L1038 1045" stroke="#715732" stroke-width="1.7"/>
+<path d="M1038 977 L1174 977" stroke="#715732" stroke-width="1.7"/>
+<path d="M1106 909 L1106 1045" stroke="#715732" stroke-width="1.7"/>
+<path d="M1038 1045 L1174 1045" stroke="#715732" stroke-width="1.7"/>
+<path d="M1174 909 L1174 1045" stroke="#715732" stroke-width="1.7"/>
+<circle cx="1038" cy="909" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1106" cy="909" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1174" cy="909" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1174" cy="909" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1038" cy="977" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1038" cy="977" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1106" cy="977" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1174" cy="977" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1038" cy="1045" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1106" cy="1045" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1106" cy="1045" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1174" cy="1045" r="12" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" stroke-dasharray="4 4"/>
+<text x="1106" y="1113" font-family="DM Mono" fill="#fff2d3" font-size="42" font-weight="400" text-anchor="middle" letter-spacing="0">3 · 4 · 8</text>
+<path d="M1398 909 L1534 909" stroke="#715732" stroke-width="1.7"/>
+<path d="M1398 909 L1398 1045" stroke="#715732" stroke-width="1.7"/>
+<path d="M1398 977 L1534 977" stroke="#715732" stroke-width="1.7"/>
+<path d="M1466 909 L1466 1045" stroke="#715732" stroke-width="1.7"/>
+<path d="M1398 1045 L1534 1045" stroke="#715732" stroke-width="1.7"/>
+<path d="M1534 909 L1534 1045" stroke="#715732" stroke-width="1.7"/>
+<circle cx="1398" cy="909" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1466" cy="909" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1534" cy="909" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1534" cy="909" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1398" cy="977" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1466" cy="977" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1466" cy="977" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1534" cy="977" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1398" cy="1045" r="20" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" />
+<circle cx="1398" cy="1045" r="15" fill="url(#lit)" stroke="none" stroke-width="2" />
+<circle cx="1466" cy="1045" r="10" fill="#100f0d" stroke="#a48753" stroke-width="2.5" />
+<circle cx="1534" cy="1045" r="12" fill="#100f0d" stroke="#e7c589" stroke-width="1.8" stroke-dasharray="4 4"/>
+<text x="1466" y="1113" font-family="DM Mono" fill="#fff2d3" font-size="42" font-weight="400" text-anchor="middle" letter-spacing="0">3 · 5 · 7</text>
+<text x="900" y="1225" font-family="DM Sans" fill="#cfbb96" font-size="43" font-weight="400" text-anchor="middle" letter-spacing="0">Same row P   /   Same column D   /   Different row and column U</text>
+<text x="900" y="1312" font-family="Cormorant Garamond" fill="#fff2d3" font-size="62" font-weight="700" text-anchor="middle" letter-spacing="0">Only one extension attains six at nine vertices.</text>
+<text x="88" y="1442" font-family="DM Mono" fill="#cfbb96" font-size="33" font-weight="400" text-anchor="start" letter-spacing="0">Rules from Yang et al.  /  2612.23626v2  /  Thm 3.3</text>
+<text x="1712" y="1442" font-family="DM Mono" fill="#e7c589" font-size="36" font-weight="400" text-anchor="end" letter-spacing="0">@misopogonos</text>
+</svg>

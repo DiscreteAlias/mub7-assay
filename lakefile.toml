@@ -1,0 +1,17 @@
+name = "mub7_assay"
+version = "0.1.0"
+srcDir = "proof"
+defaultTargets = ["Assay"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "065b579eb34c2ff551de6ae0177932a0667ef550"
+
+# The two end-to-end assemblies require the full upstream development.
+# Build those separately with checks/rebuild.sh.
+[[lean_lib]]
+name = "Assay"
+roots = ["MUB7Graph", "AssaySpec", "AssayCover", "AssaySharp",
+    "AssayEquality", "AssayOrientation", "AssayWitness", "AssayExtremal",
+    "AssayGraphCheck", "AssayFigure"]

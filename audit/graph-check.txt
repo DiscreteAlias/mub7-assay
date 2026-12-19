@@ -1,0 +1,80 @@
+'Assay.Five.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.hasFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.minEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.equalityEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.matchingEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.extremalEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.sharpWithDPU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Assay.excludeFour' does not depend on any axioms
+'Assay.Tests.dropA' depends on axioms: [propext, Quot.sound]
+'Assay.Tests.dropB' depends on axioms: [propext, Quot.sound]
+'Assay.Tests.dropC' depends on axioms: [propext, Quot.sound]
+'Assay.Tests.dropD' depends on axioms: [propext, Quot.sound]
+'Assay.Tests.dropE' depends on axioms: [propext, Quot.sound]
+'Assay.Tests.withDPU' does not depend on any axioms
+'Assay.Tests.sixEnough' depends on axioms: [propext, Quot.sound]
+ROOT Assay.minimum 5101
+AXIOM Assay.minimum propext
+USES Assay.minimum Assay.Five
+USES Assay.minimum Assay.Minimum
+USES Assay.minimum Assay.MonoOn
+USES Assay.minimum Assay.balance
+USES Assay.minimum Assay.bound
+USES Assay.minimum Assay.inside
+USES Assay.minimum Assay.memPF
+USES Assay.minimum Assay.minimum
+USES Assay.minimum Assay.pFours
+USES Assay.minimum Assay.sharpLower
+USES Assay.minimum Assay.unionCount
+AXIOM Assay.minimum Classical.choice
+USES Assay.minimum MUB7.Label
+USES Assay.minimum MUB7.instDecidableEqLabel
+AXIOM Assay.minimum Quot.sound
+USES Assay.minimum _private.AssaySharp.0.Assay.balanceAux
+USES Assay.minimum Assay.Five.D_noK4
+USES Assay.minimum Assay.Five.D_trans
+USES Assay.minimum Assay.Five.block
+USES Assay.minimum Assay.Five.blockMono
+USES Assay.minimum Assay.Five.contact
+USES Assay.minimum Assay.Five.cover
+USES Assay.minimum Assay.Five.large
+USES Assay.minimum Assay.Five.memBlock
+USES Assay.minimum Assay.Five.mk
+USES Assay.minimum Assay.Five.noPPD
+USES Assay.minimum Assay.Five.noPPU
+USES Assay.minimum Assay.Five.noUUU
+USES Assay.minimum Assay.Five.noU_mono
+USES Assay.minimum Assay.Five.symm
+USES Assay.minimum Assay.Five.tr
+USES Assay.minimum Assay.inside._proof_1_1
+USES Assay.minimum Assay.sharpLower._proof_1_1
+USES Assay.minimum Assay.sharpLower._proof_1_2
+USES Assay.minimum Assay.unionCount._proof_1_1
+USES Assay.minimum MUB7.Label.D
+USES Assay.minimum MUB7.Label.P
+USES Assay.minimum MUB7.Label.U
+USES Assay.minimum MUB7.Label.casesOn
+USES Assay.minimum MUB7.Label.ctorIdx
+USES Assay.minimum MUB7.Label.ofNat
+USES Assay.minimum MUB7.Label.ofNat_ctorIdx
+USES Assay.minimum MUB7.Label.rec
+USES Assay.minimum MUB7.instDecidableEqLabel._proof_1
+USES Assay.minimum MUB7.instDecidableEqLabel._proof_2
+USES Assay.minimum _private.AssayCover.0.Assay.Five.onlyOther
+USES Assay.minimum _private.AssaySharp.0.Assay.balanceAux._proof_1_1
+USES Assay.minimum _private.AssaySharp.0.Assay.balanceAux._proof_1_2
+USES Assay.minimum _private.AssaySharp.0.Assay.balanceAux._proof_1_3
+USES Assay.minimum _private.AssaySharp.0.Assay.balanceAux._proof_1_4
+USES Assay.minimum _private.AssaySharp.0.Assay.balanceAux._proof_1_5
+USES Assay.minimum _private.AssaySharp.0.Assay.balanceAux._proof_1_6
+USES Assay.minimum _private.AssaySharp.0.Assay.balanceAux._proof_1_7
+USES Assay.minimum _private.AssaySharp.0.Assay.balanceAux._unary
+USES Assay.minimum Assay.Five.large._proof_1_1
+USES Assay.minimum Assay.Five.large._proof_1_2
+USES Assay.minimum Assay.Five.large._proof_1_6
+USES Assay.minimum Assay.Five.large._simp_1_3
+USES Assay.minimum Assay.Five.large._simp_1_4
+USES Assay.minimum Assay.Five.large._simp_1_5

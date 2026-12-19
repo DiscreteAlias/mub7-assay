@@ -1,0 +1,12 @@
+/.lake/
+/rebuild-*/
+/out/
+__pycache__/
+*.py[cod]
+*.olean*
+*.ilean
+*.trace
+*.ndjson
+core
+core.*
+.DS_Store

@@ -1,0 +1,90 @@
+{
+  "export": "invalid.ndjson",
+  "sha256": "79033a5c4f3f844be5ae7f2dfa665b60029b57198c36e0f5ee83039ae8594cec",
+  "runs": [
+    {
+      "command": [
+        "leanchecker",
+        "--silent",
+        "--from-export",
+        "invalid.ndjson"
+      ],
+      "binary_sha256": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0",
+      "seconds": 2.07,
+      "status": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "leanchecker-paranoid",
+        "--silent",
+        "--from-export",
+        "invalid.ndjson"
+      ],
+      "binary_sha256": "806b137ac3377df48ddbe204d556fb140f7c5eb12a828422def7ea5b8b87a8e6",
+      "seconds": 2.28,
+      "status": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "lean4lean",
+        "--import",
+        "invalid.ndjson"
+      ],
+      "binary_sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+      "seconds": 3.03,
+      "status": -6,
+      "stdout": "",
+      "stderr": "PANIC at _private.Lean.Environment.0.Lean.EnvExtension.getStateImpl Lean.Environment:1376:4: invalid environment extension has been accessed\nbacktrace:\nlean4lean(+0x14b7d15) [0x555bebadad15]\nlean4lean(+0x14aec97) [0x555bebad1c97]\nlean4lean(+0x14aed7b) [0x555bebad1d7b]\nlean4lean(+0x655eff) [0x555beac78eff]\nlean4lean(+0x6a6b2e) [0x555beacc9b2e]\nlean4lean(+0x6acc22) [0x555beaccfc22]\nlean4lean(+0x14bd489) [0x555bebae0489]\nlean4lean(+0x6aec95) [0x555beacd1c95]\nlean4lean(+0x6af3fd) [0x555beacd23fd]\nlean4lean(+0x6af299) [0x555beacd2299]\nlean4lean(+0x6af3fd) [0x555beacd23fd]\nlean4lean(+0x6af3ec) [0x555beacd23ec]\nlean4lean(+0x6af3ec) [0x555beacd23ec]\nlean4lean(+0x6b0265) [0x555beacd3265]\nlean4lean(+0x509660) [0x555beab2c660]\nlean4lean(+0x50bb9b) [0x555beab2eb9b]\nlean4lean(+0x50d4de) [0x555beab304de]\nlean4lean(+0x50e7c8) [0x555beab317c8]\nlean4lean(+0x50e75b) [0x555beab3175b]\nlean4lean(+0x50e75b) [0x555beab3175b]\nlean4lean(+0x50e75b) [0x555beab3175b]\nlean4lean(+0x50e75b) [0x555beab3175b]\nlean4lean(+0x50e75b) [0x555beab3175b]\nlean4lean(+0x5109a4) [0x555beab339a4]\nlean4lean(+0x42c092) [0x555beaa4f092]\nlean4lean(+0x14662c7) [0x555beba892c7]\nlean4lean(+0x146693a) [0x555beba8993a]\n/lib/x86_64-linux-gnu/libc.so.6(+0x9273b) [0x7f3d84d7f73b]\n/lib/x86_64-linux-gnu/libc.so.6(+0x1104f8) [0x7f3d84dfd4f8]\n"
+    },
+    {
+      "command": [
+        "nanoda_bin",
+        "nanoda.json"
+      ],
+      "binary_sha256": "5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe",
+      "seconds": 0.82,
+      "status": 101,
+      "stdout": "",
+      "stderr": "\nthread 'thread_2' (31) panicked at src/tc.rs:985:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+    },
+    {
+      "command": [
+        "con-leche",
+        "invalid.ndjson"
+      ],
+      "binary_sha256": "4f427da707e247bb9fc63e67ec92fdde3dd73a172d3945af84bec56485324f06",
+      "seconds": 0.34,
+      "status": 1,
+      "stdout": "",
+      "stderr": "con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-leche: stats: phases: parse 0.1s (index 0.0s), check 0.1s\ncon-leche: stats: check pool: 0.176s wall, 9 workers, 4799 records, busy 1.503s (94.7%); tail 0.010s after the last start, 9 busy then, 0.022s worker-time in it (23.4%)\ncon-leche: stats: peak RSS 0.08 GiB\ncon-leche: invalid: type mismatch in theorem Assay.minimum [at theorem Assay.minimum, fold position 4798] (--verified) t=0.2s\n"
+    },
+    {
+      "command": [
+        "con-ron",
+        "invalid.ndjson"
+      ],
+      "binary_sha256": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+      "seconds": 0.34,
+      "status": 1,
+      "stdout": "",
+      "stderr": "con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul\ncon-ron: rejected: type mismatch in theorem [at theorem Assay.minimum, fold position 4798] (--verified) t=0.325s\n"
+    }
+  ],
+  "nanoda_config": {
+    "use_stdin": false,
+    "export_file_path": "invalid.ndjson",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "num_threads": 3,
+    "nat_extension": true,
+    "string_extension": true
+  }
+}
