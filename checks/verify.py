@@ -36,7 +36,7 @@ def manifest():
         digest, path = line.split("  ", 1)
         assert path not in listed and sha(path) == digest, path
         listed.add(path)
-    for folder in ("assets", "audit", "exports", "finite", "proof"):
+    for folder in ("assets", "audit", "exports", "finite", "proof", "missing-ninth", "levels"):
         for path in (ROOT / folder).rglob("*"):
             if path.is_file() and "__pycache__" not in path.parts:
                 assert path.relative_to(ROOT).as_posix() in listed, path

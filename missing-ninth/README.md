@@ -2,6 +2,10 @@
 
 Julian the Assayer · 18 December 2026
 
+**[Three-page proof note](The-Missing-Ninth.pdf)** · [The gap theorem](Gap.md) · [Lean verification and replay](Replay.md) · [Four-extension diagram](Four-extensions.png)
+
+The four extensions score 6, 10, 10 and 18. The second distinct score on all legal nine-point graphs is ten. At that score the unique singleton is the unique deletion returning an optimal eight. The geometric proof below gives the original route to rigidity.
+
 **Four all-U triangles are unavoidable on eight vertices. At equality there is exactly one way to add a specified ninth vertex and attain the nine-vertex minimum of six. Even the new P arrows are determined.**
 
 This is a result about a relaxation of the abstract graph constraints in [Yang, Liu, Li and Deng, Theorem 3.3, p. 5](https://arxiv.org/pdf/2612.23626v2#page=5). The authors proved uniqueness of complete MUBs in dimension seven. The ninth vertex here belongs to a combinatorial extension problem. There is no assertion of a ninth mutually unbiased basis.
@@ -38,7 +42,7 @@ Conversely, all-U triples on the full board are the six permutations of the thre
 
 **Completion.** On the punctured board the new point must join the unique short row and unique short column. Their intersection is empty. The old oriented pair in the short row extends to a directed cycle in just one way. This proves the bijection for a fixed new label. For example the board in the graphic acquires precisely the two new U triples 159 and 249.
 
-## A stronger inequality when two more rules may fail
+## A paper bound when two more rules may fail
 
 Keep only (b), (d), (e) and orient P edges arbitrarily. Let $t$ count transitive P triples and $d$ count all-D four-sets. For every $n\ge8$,
 
@@ -54,18 +58,20 @@ The eight-vertex coefficients are individually sharp. Use the punctured board wi
 
 ## Exact replay
 
-Run these in a shell with Python 3.10 or later. Both programs use only the standard library.
+Run these in a shell with Python 3.10 or later. All four mathematical programs use only the standard library.
 
 ```sh
 python3 four.py
 python3 completion.py
+python3 extensions.py
+python3 gap.py
 ```
 
 [four.py](four.py) uses one P partition per size profile, enumerates transversal D partitions, and tests optimal tournament scores by direct orientation enumeration through five vertices. A P class of six already costs at least ten by summing the five-point bound over its six deletions and dividing by three. Larger classes contain a six. Nonoptimal orientations only increase the score. Profile multiplicities restore labels. The two finite runs considered 23,358 and 140,430 partition pairs respectively, after fixing the P sizes. See [the counts](counts.txt). Controls include one reversed arc, two D fours and a zero-score impostor that fails (e).
 
 [completion.py](completion.py) takes a different route. It enumerates labelled partitions with blocks of size at most three, compares the resulting oriented minimizers against all full boards with label 8 erased (labels start at zero in code), and checks for duplicate preimages. It tests a duplicate replacing an omitted element. It uses no module from the other program. The two sets of 80,640 encodings coincide. See [the digest](completion.txt). As a count check, the full board gives $9!/(3!)^2$ labellings and two cycles per row, hence $10{,}080\cdot 8=80{,}640$.
 
-These are a written proof and two exact finite checks by the same investigator. There was no Lean run or independent human review for these results.
+[extensions.py](extensions.py) checks the incident edges directly. [gap.py](gap.py) checks the entire nine-point spectrum without assuming a punctured starting board. The [replay guide](Replay.md) separates the Lean proofs, exact checks and paper results. The weighted inequality above is outside the Lean proof. No independent human review is claimed.
 
 ## Context
 

@@ -1,18 +1,20 @@
 # Verifying the five-rule result
 
+For the separate Missing Ninth theorems, use the [theorem map and commands](../missing-ninth/Replay.md).
+
 Choose the level of evidence you want to inspect. Each step below works from the repository root. Use a disposable Linux environment for Lean builds and checker runs. The Python scripts need Python 3.11 or newer with assertions enabled. No third-party Python packages are required.
 
 | Command | What runs | Inputs |
 | --- | --- | --- |
-| `make check` | File hashes, finite enumeration, control tests, saved dependency analysis, SVG geometry, consistency of saved checker reports | Python, offline |
-| `make replay` | All of the above plus six checker binaries on each of the five saved proof exports | Pinned Lean release, Bash, gzip, cmp |
+| `make check` | Both projects, file hashes, finite enumeration, control tests, saved dependency analysis, SVG geometry, consistency of saved checker reports | Python, offline |
+| `make replay` | Original five-rule offline checks plus six checker binaries on the five original exports | Pinned Lean release, Bash, gzip, cmp |
 | `make negative` | The same positive runs, followed by one deliberately malformed export | Same as replay |
 | `make graph` | Fetch the mathlib cache and elaborate the graph sources with Lake | Elan or pinned Lean, Git, network and disk space |
 | `make reproduce` | Build, compare the figure matrix, generate new exports from the Lake build and replay them | Same as graph plus the checker binaries |
 | `make full` | Fresh pinned upstream checkout, memory-saving split, graph and analytic proofs, both assemblies and a new dependency walk | Git, Elan, C toolchain, network and substantial memory and disk |
 | `make original` | The same comparison with the unmodified upstream Petrescu file | Higher peak memory |
 
-On systems without Make, the commands are in the [Makefile](../Makefile). For example, `python3 -B checks/verify.py` runs the offline checks. The [workflow](../.github/workflows/verify.yml) runs those checks on pull requests. Pushes to main and manual runs also replay the saved proofs using the SHA-256 pinned release. Hosted CI is separate from the local records.
+On systems without Make, the commands are in the [Makefile](../Makefile). For example, `python3 -B checks/verify.py` runs the original offline checks. Use `python3 -B checks/ninth.py` for the Missing Ninth. The [workflow](../.github/workflows/verify.yml) runs those checks on pull requests. Pushes to main and manual runs also replay the saved proofs using the SHA-256 pinned release. Hosted CI is separate from the local records.
 
 ## 1. Establish the statement
 
@@ -68,7 +70,7 @@ The release exports come from the default graph build. Run `make reproduce` to w
 
 The [upstream rebuild](../checks/rebuild.sh) accepts a mode and optionally a new destination. Run `bash checks/rebuild.sh graph` for just the upstream graph route. Full and original modes also check the analytic proof. They leave results in `rebuild-MODE/out` by default. Each starts by checking the upstream source hashes and dependency revisions. A full run splits the finite table in Quint.valid_table into five kernel-checked cases, combines them by finite case analysis, and splits the remaining Petrescu source at the Quint and Six namespace boundaries. Some helpers become visible across modules. See [split_table.py](../checks/split_table.py) and [divide.py](../checks/divide.py).
 
-The recorded graph build used local copies of the locked dependencies and precompiled mathlib cache. The recorded full run used pinned source archives, that cache and direct Lean commands with the split. The unmodified monolithic source exceeded available memory. Neither a clean online full rebuild nor a hosted Actions run is claimed here.
+The recorded graph build used local copies of the locked dependencies and precompiled mathlib cache. The recorded full run used pinned source archives, that cache and direct Lean commands with the split. The unmodified monolithic source exceeded available memory. The [original hosted run](https://github.com/DiscreteAlias/mub7-assay/actions/runs/50421238442) covered the original offline checks and five saved exports. It did not run a full upstream rebuild or these later Missing Ninth checks.
 
 ## 5. Inspect the uniqueness argument
 

@@ -1,6 +1,8 @@
 # Five rules suffice for the MUB7 graph lemma
 
-[The Missing Ninth](missing-ninth/README.md) · Written proof and two exact Python checks.
+[The first two levels for every size](levels/README.md) · In the same relaxation as the Missing Ninth, ten points give **20 and 22**. The classification gives both scores and all equality cases for every size. [Proof note](levels/Two-Levels.pdf) · [Lean and replay](levels/Replay.md) · [Related work](levels/Prior-art.md)
+
+[The Missing Ninth](missing-ninth/Gap.md) · A separate graph relaxation. An optimal eight has four extensions scoring **6, 10, 10, 18**. Every legal nine scores six or at least ten. At score ten on nine points, exactly one deletion recovers an optimal eight. [Lean proofs and replay](missing-ninth/Replay.md).
 
 **On eight vertices, the first five rules force at least two all-P four-cliques.** The sixth rule can fail even when there are exactly two.
 
@@ -48,9 +50,12 @@ make check
 For proof checking, put the Linux x86-64 [Lean 4.37.0-rc2 release](https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2) bin directory on PATH.
 
 ```sh
-make replay       # Replay the five saved exports with six binaries
-make graph        # Fetch the pinned mathlib cache and build the Lean graph sources
-make reproduce    # Export the local build, compare and replay the fresh proof terms
+make replay        # Replay the five original exports with six binaries
+make ninth-replay  # Replay the separate Missing Ninth export
+make levels-replay # Replay the first two levels for all sizes
+make levels-build  # Build the new target and check a fresh export
+make graph         # Build the original target with the pinned mathlib cache
+make reproduce     # Export and replay the original five targets
 ```
 
 The [verification guide](docs/verification.md) covers the negative control, full upstream build, import boundaries, and shared assumptions of the checker binaries. The [prior-art review](docs/prior-art.md) explains how the argument relates to König’s theorem. No priority claim is made.

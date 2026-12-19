@@ -15,3 +15,16 @@ name = "Assay"
 roots = ["MUB7Graph", "AssaySpec", "AssayCover", "AssaySharp",
     "AssayEquality", "AssayOrientation", "AssayWitness", "AssayExtremal",
     "AssayGraphCheck", "AssayFigure"]
+
+# Independent graph relaxation with strict P orientations.
+[[lean_lib]]
+name = "Ninth"
+roots = ["NinthBase", "NinthRules", "NinthTriples", "NinthCount", "NinthLines",
+    "NinthRigidity", "NinthAttach", "NinthClassification", "NinthGap", "NinthDelete",
+    "NinthExample", "NinthGlobal", "NinthSecond", "NinthRecovery", "NinthGeneral", "Ninth"]
+
+# The first two distinct UUU scores on every finite ground set.
+[[lean_lib]]
+name = "Levels"
+roots = ["LevelsStats", "LevelsBounds", "LevelsUnion", "LevelsBoard", "LevelsSeeds",
+    "LevelsAll", "LevelsMatrix", "LevelsCorners", "LevelsSmall", "LevelsShapes", "Levels"]

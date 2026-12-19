@@ -25,3 +25,7 @@ I found no earlier explicit statement in the material reviewed that deletes (f) 
 The review covered both paper versions, the supplement, the formalization, citations and public discussions. Searches included the authors and theorem names, Chinese search terms, equivalent graph and matrix formulations, rook placements, Ramsey examples and nearby quantum classifications. Multiple mirrors of one paper count as a single source.
 
 Indexing was incomplete. The paper was only days old at the time of the review. Access to Semantic Scholar, the direct arXiv API, some OpenAlex searches, Google Books and SciRate was limited. A failed lookup supplies no evidence about prior work. Later revisions, unindexed papers, private work, or an equivalent result in different terminology could change this assessment.
+
+## Missing Ninth
+
+See the separate [matching-polynomial and completion review](../missing-ninth/Gap.md#scope-and-related-work) for the strict orientation problem with UUU allowed.

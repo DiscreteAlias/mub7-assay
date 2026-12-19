@@ -21,7 +21,7 @@ jobs:
       - run: make check
 
   proof-replay:
-    name: Replay five exports with six checker binaries
+    name: Replay seven exports with six checker binaries
     needs: offline
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
@@ -42,3 +42,5 @@ jobs:
           tar --zstd --strip-components=1 -xf lean.tar.zst -C lean
           echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
       - run: make replay
+      - run: make ninth-replay
+      - run: make levels-replay

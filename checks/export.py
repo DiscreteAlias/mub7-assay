@@ -23,8 +23,9 @@ def inspect(src, bad=None):
    if 'thm' in d:
     t=d['thm']
     name=seen[t['name']]
-    if name.startswith(('Assay.','MUB7.')): statements.append(name)
-    if bad and name=='Assay.minimum':
+    if name.startswith(('Assay.','MUB7.','Ninth.')): statements.append(name)
+    mutant={'levels':'Ninth.Levels.allOrders','ninth':'Ninth.uniqueCompletion'}.get(src.stem,'Assay.minimum')
+    if bad and name==mutant:
      assert t['value']!=t['type']
      t['value']=t['type']
      line=(json.dumps(d,separators=(',',':'))+'\n').encode()
@@ -38,6 +39,10 @@ def inspect(src, bad=None):
   'extremal':['extremalEight','sharpWithDPU']}
  if src.stem in required:
   assert {'Assay.'+n for n in required[src.stem]}<=set(statements)
+ if src.stem in ('ninth','levels'):
+  roots=Path(__file__).with_name(src.stem+'-roots.txt').read_text().split()
+  assert len(roots)==len(set(roots))=={'ninth':28,'levels':27}[src.stem]
+  assert set(roots)<=set(statements), set(roots)-set(statements)
  if bad: assert muts==1
  assert set(axioms)<={'propext','Classical.choice','Quot.sound'}
  assert not any(x in seen.values() for x in ['sorryAx','Lean.ofReduceBool','MUB7.EdgeHyp','MUB7.no_DPU',"MUB7.no_DPU'",'MUB7.Sec5A.dpu_core','MUB7.mub7_unique'])

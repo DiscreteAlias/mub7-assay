@@ -1,0 +1,11 @@
+Row reversals (0, 0, 0)   UUU totals [6, 10, 10, 18]
+Row reversals (0, 0, 1)   UUU totals [6, 10, 10, 18]
+Row reversals (0, 1, 0)   UUU totals [6, 10, 10, 18]
+Row reversals (0, 1, 1)   UUU totals [6, 10, 10, 18]
+Row reversals (1, 0, 0)   UUU totals [6, 10, 10, 18]
+Row reversals (1, 0, 1)   UUU totals [6, 10, 10, 18]
+Row reversals (1, 1, 0)   UUU totals [6, 10, 10, 18]
+Row reversals (1, 1, 1)   UUU totals [6, 10, 10, 18]
+PASS: 8 orientations x 65,536 assignments = 524,288 cases.
+Four legal extensions per orientation. Exactly one attains six.
+Both single-arrow reversals failed for each optimum.
